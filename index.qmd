@@ -31,10 +31,10 @@ listing:
 <p class="home-hello">Hello, I'm</p>
 <div class="home-name" role="heading" aria-level="1">Roza Ghaedi</div>
 
-<p class="home-roles"><span class="home-typed" data-roles="PhD Researcher at Cardiff University|AI for Health Equity">PhD Researcher at Cardiff University</span><span class="home-caret" aria-hidden="true"></span></p>
+<p class="home-roles"><span class="home-typed" data-roles="PhD Researcher at Cardiff University|Operational Research &amp; Healthcare Analytics">PhD Researcher at Cardiff University</span><span class="home-caret" aria-hidden="true"></span></p>
 
 <p class="home-tagline">
-I work on AI-driven forecasting and fairness-aware machine learning to reduce health screening inequalities, combining graph neural networks, discrete-event simulation, and qualitative research to help build more equitable public health systems.
+I use operational research and mathematical modelling to reduce inequalities in NHS waiting lists, drawing on machine learning and AI to help build more equitable public health systems.
 </p>
 
 <div class="home-social" aria-label="Social links">
@@ -65,7 +65,7 @@ I work on AI-driven forecasting and fairness-aware machine learning to reduce he
 
 <section class="home-section home-facts-band home-reveal">
 <div class="home-facts">
-<div class="home-fact"><span class="home-num" data-count="7">7</span><span class="home-plus">+</span><p>Papers &amp; preprints</p></div>
+<div class="home-fact"><span class="home-num" data-count="5">5</span><p>Papers &amp; preprints</p></div>
 <div class="home-fact"><span class="home-num" data-count="5">5</span><p>Research projects</p></div>
 <div class="home-fact"><span class="home-num" data-count="3">3</span><p>Academic degrees</p></div>
 </div>
@@ -82,7 +82,7 @@ I work on AI-driven forecasting and fairness-aware machine learning to reduce he
 
 <section class="home-section home-contact home-reveal">
 <h2 class="home-h2">Get in Touch</h2>
-<p>I'm always happy to talk about research collaborations in AI for health, forecasting, or fair machine learning.</p>
+<p>I'm always happy to talk about research collaborations in operational research, healthcare analytics, or AI for health.</p>
 <div class="home-buttons home-contact-buttons">
 <a class="home-btn home-btn-primary" href="mailto:ghaedir@cardiff.ac.uk"><i class="bi bi-envelope"></i> ghaedir@cardiff.ac.uk</a>
 <a class="home-btn" href="https://profiles.cardiff.ac.uk/research-staff/ghaedir" target="_blank" rel="noopener"><i class="bi bi-bank"></i> University profile</a>

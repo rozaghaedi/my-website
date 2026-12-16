@@ -1,5 +1,5 @@
 ---
-title: "RepoForge AI: Agentic Test Generation for Public Python Repositories"
+title: "RepoForge AI: Agentic Test Generation for Python Repositories"
 description: "A multi-agent system that scans public Git repositories and generates validated pytest suites using RAG over ChromaDB-indexed code with Gemini-based generation."
 date: 2025-03-01
 categories: [Multi-Agent AI, LLM Agents, Software Engineering]
