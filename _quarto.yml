@@ -21,8 +21,6 @@ website:
             href: publications/journal_articles/index.qmd
           - text: Conference Papers
             href: publications/conference_papers/index.qmd
-          - text: Book Chapters
-            href: publications/book_chapters/index.qmd
           - text: Working Papers
             href: publications/working_papers/index.qmd
       - text: Talks
