@@ -45,7 +45,7 @@ I use operational research and mathematical modelling to reduce inequalities in 
 </div>
 
 <div class="home-buttons">
-<a class="home-btn home-btn-primary" href="cv/Razieh_Ghaedi_CV.pdf" target="_blank" rel="noopener"><i class="bi bi-download"></i> Download CV</a>
+<a class="home-btn home-btn-primary" href="cv/Razieh_Ghaedi_CV.pdf?v=2026-12-16" target="_blank" rel="noopener"><i class="bi bi-download"></i> Download CV</a>
 <a class="home-btn" href="about/index.qmd"><i class="bi bi-person"></i> About me</a>
 </div>
 </div>
