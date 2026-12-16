@@ -14,7 +14,7 @@ listing:
     description: "Venue / status"
   sort: "date desc"
   date-format: "YYYY"
-  max-items: 4
+  max-items: 5
   sort-ui: false
   filter-ui: false
 ---
